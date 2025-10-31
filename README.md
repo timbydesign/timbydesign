@@ -34,4 +34,12 @@ When I’m not working with world-class designers and engineers, I’m usually:
 ### ✨ Connect
 [LinkedIn](https://linkedin.com/in/timallenux) • [Instagram](https://instagram.com/timothyallen) • [Sanctuary](https://reachsanctuary.com)  
 
-> “Design isn’t just what we make. It’s how we move through the world — with curiosity, care, and conviction.” 
+> “Design isn’t just what we make. It’s how we move through the world — with curiosity, care, and conviction.”
+---
+
+### 🧠 Featured posts & talks
+- [Config 2025: Building for the physical world](https://www.youtube.com/watch?v=uCwVPcwUD6c)
+- [Design for Belonging - Adobe Max Oct 2020](https://www.youtube.com/watch?v=c8DrTZkpCxs&t=2s)
+- [Fast Company - Behind Fluent Design, Microsoft's Vision for the Future of Interfaces](https://www.fastcompany.com/90124947/exclusive-behind-fluent-design-microsofts-vision-for-the-future-of-interfaces)
+- [Fast Company - Zocdoc Innovation by Design](https://www.fastcompany.com/3063030/how-zocdocs-zee-avatar-makes-health-care-more-human)
+
