@@ -3,7 +3,7 @@
 I build teams, tools, and stories that help people design a better world.  
 Currently leading **Design & Research at GitHub + Microsoft Core AI**, where we’re shaping the next generation of creative tools for builders everywhere.
 
-Before that, I spent the last decade leading design and research at **Instacart**, **Airbnb**, **Microsoft**, and a few places that taught me how curiosity, design, data, and community come together to create real impact.  
+Before that, I spent the last two decades leading design and research at **Instacart**, **Airbnb**, **Microsoft**, and a few places that taught me how curiosity, design, data, and community come together to create real impact.  
 
 When I’m not working with world-class designers and engineers, I’m usually:  
 - Hosting **Sanctuary**, a retreat I founded for creative leaders to rest, reconnect, and grow.  
@@ -23,11 +23,6 @@ When I’m not working with world-class designers and engineers, I’m usually:
 - **Prototype Studio** – Experiments in design + AI collaboration  
 - **Sanctuary Retreats** – Coaching and community for creative leaders  
 - **Design Futures** – Notes, talks and essays on building human-centered systems at scale  
-
----
-
-### 🛠️ Tools of the trade
-`Figma` `React` `Next.js` `Python` `Notion` `Framer` `GitHub Copilot` `Pen & Paper`
 
 ---
 
