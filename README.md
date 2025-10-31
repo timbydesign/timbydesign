@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hey, I'm Tim 👋🏾  
 
-<!--
-**timbydesign/timbydesign** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build teams, tools, and stories that help people design a better world.  
+Currently leading **Design & Research at GitHub + Microsoft Core AI**, where we’re shaping the next generation of creative tools for builders everywhere.
 
-Here are some ideas to get you started:
+Before that, I spent the last decade leading design and research at **Instacart**, **Airbnb**, **Microsoft**, and a few places that taught me how curiosity, design, data, and community come together to create real impact.  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+When I’m not working with world-class designers and engineers, I’m usually:  
+- Hosting **Sanctuary**, a retreat I founded for creative leaders to rest, reconnect, and grow.  
+- Sketching ideas that blend craft and code.  
+- Being a dad to two curious kids who remind me daily that creativity starts with play.
+
+---
+
+### 🧩 What I’m exploring
+- How AI can *amplify* human imagination, not replace it  
+- Building design systems that learn and adapt  
+- The intersection of leadership, psychology, and creative flow  
+
+---
+
+### 🌱 Current projects
+- **Prototype Studio** – Experiments in design + AI collaboration  
+- **Sanctuary Retreats** – Coaching and community for creative leaders  
+- **Design Futures** – Notes, talks and essays on building human-centered systems at scale  
+
+---
+
+### 🛠️ Tools of the trade
+`Figma` `React` `Next.js` `Python` `Notion` `Framer` `GitHub Copilot` `Pen & Paper`
+
+---
+
+### ✨ Connect
+[LinkedIn](https://linkedin.com/in/timallenux) • [Instagram](https://instagram.com/timothyallen) • [Sanctuary](https://reachsanctuary.com)  
+
+> “Design isn’t just what we make. It’s how we move through the world — with curiosity, care, and conviction.” 
